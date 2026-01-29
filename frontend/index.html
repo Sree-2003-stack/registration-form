@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Registration Form</h2>
+<div id="errorBox" style="color:red;"></div><br>
+<div id="successBox" style="display:none;"></div>
+
+
+<form>
+
+    <form>
+
+        <label>First Name *</label><br>
+        <input type="text" id="firstName">
+        <span class="error" id="firstNameError"></span><br><br>
+
+        <label>Last Name *</label><br>
+        <input type="text" id="lastName">
+        <span class="error" id="lastNameError"></span><br><br>
+
+        <label>Email *</label><br>
+        <input type="email" id="email">
+        <span class="error" id="emailError"></span><br><br>
+
+        <label>Phone Number *</label><br>
+        <input type="text" id="phone">
+        <span class="error" id="phoneError"></span><br><br>
+
+        <label>Age</label><br>
+        <input type="number" id="age"><br><br>
+
+        <label>Gender *</label><br>
+        <input type="checkbox" name="gender"> Male
+        <input type="checkbox" name="gender"> Female
+        <input type="checkbox" name="gender"> Other
+        <span class="error" id="genderError"></span><br><br>
+
+        <label>Address</label><br>
+        <textarea id="address"></textarea><br><br>
+
+        <label>Country</label><br>
+        <select id="country">
+            <option value="">Select Country</option>
+            <option>India</option>
+            <option>USA</option>
+        </select><br><br>
+
+        <label>State</label><br>
+        <select id="state">
+            <option value="">Select State</option>
+        </select><br><br>
+
+        <label>City</label><br>
+        <select id="city">
+            <option value="">Select City</option>
+        </select><br><br>
+
+        <label>Password</label><br>
+        <input type="password" id="password"><br><br>
+        <span id="passwordStrength"></span><br><br>
+
+
+        <label>Confirm Password</label><br>
+        <input type="password" id="confirmPassword"><br><br>
+        <span class="error" id="confirmPasswordError"></span><br><br>
+
+        <input type="checkbox" id="terms">
+        I accept Terms & Conditions *
+        <span class="error" id="termsError"></span><br><br>
+
+        <button type="submit" id="submitBtn" disabled>Register</button>
+
+    </form>
+
+
+</form>
+<script src="script.js"></script>
+
+</body>
+</html>

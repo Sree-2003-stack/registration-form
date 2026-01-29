@@ -1,0 +1,126 @@
+/* ===== RESET & BASE ===== */
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 40px;
+}
+
+/* ===== FORM CONTAINER ===== */
+form {
+    background-color: #ffffff;
+    max-width: 520px;
+    margin: auto;
+    padding: 25px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== HEADING ===== */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+/* ===== LABELS ===== */
+label {
+    font-size: 14px;
+    color: #34495e;
+    font-weight: 600;
+}
+
+/* ===== INPUTS & SELECTS ===== */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 6px;
+    margin-bottom: 12px;
+    border: 1px solid #ccd1d6;
+    border-radius: 5px;
+    font-size: 14px;
+    background-color: #ffffff;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #4a90e2;
+    outline: none;
+}
+
+/* ===== CHECKBOX GROUP ===== */
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 6px;
+}
+
+/* ===== ERROR TEXT ===== */
+.error {
+    color: #d93025;
+    font-size: 12px;
+    margin-top: -8px;
+    margin-bottom: 8px;
+    display: block;
+}
+
+/* ===== ERROR BORDER ===== */
+input.error-border,
+select.error-border,
+textarea.error-border {
+    border: 2px solid #d93025;
+}
+
+/* ===== PASSWORD STRENGTH ===== */
+#passwordStrength {
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* ===== SUBMIT BUTTON ===== */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #2c3e50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1f2d3a;
+}
+
+/* ===== DISABLED BUTTON ===== */
+button:disabled {
+    background-color: #b0b7bd;
+    cursor: not-allowed;
+}
+
+/* ===== TOP ERROR BOX ===== */
+#errorBox {
+    color: #d93025;
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+#successBox {
+    background-color: #ecfdf5;
+    color: #065f46;
+    border: 1px solid #10b981;
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
